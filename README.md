@@ -157,10 +157,12 @@ Python ≥ 3.10 and the packages in `requirements.txt`. Training requires a CUDA
 
 ## Citation
 
-```
-<CITATION>
-```
+### Data Protection and Code Availability
 
-## License
+This repository provides research code and selected aggregate results supporting the study. To comply with data protection requirements and cohort-specific access agreements, participant-level data, personal identifiers, neuroimaging data, and derived participant-level representations are not publicly distributed.
 
-<LICENSE>
+Sensitive information, including internal directory structures, file paths, and institution-specific configurations, has been removed or replaced with placeholders.
+
+Reproducing the analyses requires authorized access to the original datasets and corresponding input files. Data access is governed by the respective policies of the German National Cohort (NAKO), UK Biobank, and FOR2107.
+
+
