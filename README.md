@@ -1,13 +1,15 @@
-# CNM vs DNM: phenotype-informed contrastive normative modeling of MRI brain age
+# CNM vs DNM: Phenotype-informed contrastive normative modeling of MRI brain age
 
-Code for the paper **"Phenotype-informed contrastive normative modeling for clinically sensitive MRI brain-age deviations"** (<AUTHORS>, <YEAR>).
+Code accompanying the manuscript:
+
+**Rezaei, S., et al. (2026).** *Phenotype-informed contrastive normative modeling for clinically sensitive MRI brain-age deviations.* Manuscript in preparation.
 
 The study compares two structural-MRI representation strategies:
 
-- **CNM** (contrastive normative modeling): a 3D ResNet MRI encoder trained jointly with a tabular phenotype encoder. Positives in the contrastive loss are a participant's nearest neighbours in tabular-embedding space.
-- **DNM** (deep normative modeling): the same MRI encoder trained to predict chronological age in strict healthy controls.
+- **CNM (Contrastive Normative Modeling):** A 3D ResNet MRI encoder trained jointly with a tabular phenotype encoder. Positive pairs in the contrastive objective are defined using participants' nearest neighbours in the tabular embedding space.
+- **DNM (Deep Normative Modeling):** The same MRI encoder architecture trained to predict chronological age using a strictly healthy reference population.
 
-Both models are developed on NAKO. Brain-age gaps (BAG) and latent-space directions derived from their 1024-dimensional MRI embeddings are then compared in held-out NAKO participants, UK Biobank and FOR2107.
+Both models are developed using NAKO data. Brain-age gaps (BAGs) and latent-space directions derived from their 1,024-dimensional MRI embeddings are evaluated in held-out NAKO participants and independently assessed in UK Biobank and FOR2107.
 
 ## Repository layout
 
