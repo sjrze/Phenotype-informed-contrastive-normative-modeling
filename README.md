@@ -155,8 +155,6 @@ No participant-level data, identifiers, embeddings or model weights are included
 
 Python ≥ 3.10 and the packages in `requirements.txt`. Training requires a CUDA GPU; all other steps run on CPU.
 
-## Citation
-
 ### Data Protection and Code Availability
 
 This repository provides research code and selected aggregate results supporting the study. To comply with data protection requirements and cohort-specific access agreements, participant-level data, personal identifiers, neuroimaging data, and derived participant-level representations are not publicly distributed.
