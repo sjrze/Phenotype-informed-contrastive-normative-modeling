@@ -1,0 +1,20 @@
+{
+  "final_manifest_csv": "<PRIVATE_DIR>/final_embedding_ID_manifest_v1.csv",
+  "dev_split_manifest_csv": "<PRIVATE_DIR>/development_split_manifest.csv",
+  "dev_train_files": {
+    "A_latent": ["<CNM_RUN_DIR>/FULL_A_vs_B_LATENT/results/embeddings_npz/<CNM development-training embeddings>.npz"],
+    "B_latent": ["<CNM_RUN_DIR>/FULL_A_vs_B_LATENT/results/embeddings_npz/<DNM development-training embeddings>.npz"]
+  },
+  "eval_files": {
+    "A_latent": {
+      "UKB": ["<CNM_RUN_DIR>/predictions_full/embeddings_full/<CNM UKB embeddings>.npz"],
+      "NAKO": ["<CNM_RUN_DIR>/predictions_full/embeddings_full/<CNM NAKO embeddings>.npz"],
+      "FOR2107": ["<CNM_RUN_DIR>/predictions_full/embeddings_full/<CNM FOR2107 embeddings>.npz"]
+    },
+    "B_latent": {
+      "UKB": ["<CNM_RUN_DIR>/predictions_full/embeddings_full/<DNM UKB embeddings>.npz"],
+      "NAKO": ["<CNM_RUN_DIR>/predictions_full/embeddings_full/<DNM NAKO embeddings>.npz"],
+      "FOR2107": ["<CNM_RUN_DIR>/predictions_full/embeddings_full/<DNM FOR2107 embeddings>.npz"]
+    }
+  }
+}

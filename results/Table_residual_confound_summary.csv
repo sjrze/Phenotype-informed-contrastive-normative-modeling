@@ -1,0 +1,10 @@
+cohort,model,n,R2,adjusted_R2,formula
+UKB,Full_CNM,11652,3.4572183539749446e-05,-0.0007384641375691725,BAG ~ age + age^2 + TIV + sex + sex*age + sex*age^2 + site
+UKB,Healthy_only_CNM,11652,6.624903225238565e-05,-0.0007067628006551807,BAG ~ age + age^2 + TIV + sex + sex*age + sex*age^2 + site
+UKB,DNM,11652,5.232094974461088e-05,-0.0007207016504489072,BAG ~ age + age^2 + TIV + sex + sex*age + sex*age^2 + site
+NAKO,Full_CNM,471,0.00035582586197424604,-0.039453012931133014,BAG ~ age + age^2 + TIV + sex + sex*age + sex*age^2 + site
+NAKO,Healthy_only_CNM,471,0.0004870000995127466,-0.03931661494077199,BAG ~ age + age^2 + TIV + sex + sex*age + sex*age^2 + site
+NAKO,DNM,471,0.00028284270501222064,-0.03952890249700047,BAG ~ age + age^2 + TIV + sex + sex*age + sex*age^2 + site
+FOR2107,Full_CNM,223,0.025051322670682996,-0.006691192405155144,BAG ~ age + age^2 + TIV + sex + sex*age + sex*age^2 + site
+FOR2107,Healthy_only_CNM,223,0.028988674646227675,-0.0026256475745929375,BAG ~ age + age^2 + TIV + sex + sex*age + sex*age^2 + site
+FOR2107,DNM,223,0.014310806036089141,-0.01778140027901487,BAG ~ age + age^2 + TIV + sex + sex*age + sex*age^2 + site

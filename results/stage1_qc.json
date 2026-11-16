@@ -1,0 +1,120 @@
+{
+  "stage1_qc": [
+    {
+      "cohort": "UKB",
+      "stage1_source": "manifest original_group == HEALTHY",
+      "healthy_CNM_stage1": {
+        "fit_n_rows_before_finite_filter": 12281,
+        "fit_n_rows": 12281,
+        "n_site_levels": 4,
+        "site_levels": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "n_coefficients": 10,
+        "formula": "1 + age + age^2 + sex + TIV + sex*age + sex*age^2 + site dummies"
+      },
+      "fresh_DNM_stage1": {
+        "fit_n_rows_before_finite_filter": 12281,
+        "fit_n_rows": 12281,
+        "n_site_levels": 4,
+        "site_levels": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "n_coefficients": 10,
+        "formula": "1 + age + age^2 + sex + TIV + sex*age + sex*age^2 + site dummies"
+      },
+      "fresh_DNM_vs_frozen_max_abs_difference_years": 5.116256866943836e-05,
+      "fresh_DNM_vs_frozen_mean_abs_difference_years": 2.4975996902661767e-05,
+      "fresh_DNM_vs_frozen_correlation": 0.9999999999652507
+    },
+    {
+      "cohort": "NAKO",
+      "stage1_source": "manifest original_group == HEALTHY",
+      "healthy_CNM_stage1": {
+        "fit_n_rows_before_finite_filter": 478,
+        "fit_n_rows": 478,
+        "n_site_levels": 13,
+        "site_levels": [
+          "11",
+          "21",
+          "22",
+          "23",
+          "31",
+          "32",
+          "33",
+          "51",
+          "52",
+          "53",
+          "81",
+          "811",
+          "813"
+        ],
+        "n_coefficients": 19,
+        "formula": "1 + age + age^2 + sex + TIV + sex*age + sex*age^2 + site dummies"
+      },
+      "fresh_DNM_stage1": {
+        "fit_n_rows_before_finite_filter": 478,
+        "fit_n_rows": 478,
+        "n_site_levels": 13,
+        "site_levels": [
+          "11",
+          "21",
+          "22",
+          "23",
+          "31",
+          "32",
+          "33",
+          "51",
+          "52",
+          "53",
+          "81",
+          "811",
+          "813"
+        ],
+        "n_coefficients": 19,
+        "formula": "1 + age + age^2 + sex + TIV + sex*age + sex*age^2 + site dummies"
+      },
+      "fresh_DNM_vs_frozen_max_abs_difference_years": 8.50985654454739e-05,
+      "fresh_DNM_vs_frozen_mean_abs_difference_years": 2.5724157043128484e-05,
+      "fresh_DNM_vs_frozen_correlation": 0.9999999999716815
+    },
+    {
+      "cohort": "FOR2107",
+      "stage1_source": "fresh prediction group_source == HEALTHY_CSV + covariate_FOR_merged.csv; invalid sex rows excluded",
+      "healthy_CNM_stage1": {
+        "fit_n_rows_before_finite_filter": 416,
+        "fit_n_rows": 416,
+        "n_site_levels": 2,
+        "site_levels": [
+          "1",
+          "2"
+        ],
+        "n_coefficients": 8,
+        "formula": "1 + age + age^2 + sex + TIV + sex*age + sex*age^2 + site dummies"
+      },
+      "fresh_DNM_stage1": {
+        "fit_n_rows_before_finite_filter": 416,
+        "fit_n_rows": 416,
+        "n_site_levels": 2,
+        "site_levels": [
+          "1",
+          "2"
+        ],
+        "n_coefficients": 8,
+        "formula": "1 + age + age^2 + sex + TIV + sex*age + sex*age^2 + site dummies"
+      },
+      "fresh_prediction_original_healthy_rows": 417,
+      "healthy_stage1_valid_rows_expected": 416,
+      "fresh_DNM_vs_frozen_max_abs_difference_years": 8.132432662910638e-05,
+      "fresh_DNM_vs_frozen_mean_abs_difference_years": 2.726717892109784e-05,
+      "fresh_DNM_vs_frozen_correlation": 0.9999999999631061
+    }
+  ],
+  "analysis_frame_rows": 20154
+}

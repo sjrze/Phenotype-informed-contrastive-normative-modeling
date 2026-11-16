@@ -1,0 +1,3 @@
+comparison,n_stacked_observations,n_unique_participant_clusters,beta_case_SD,robust_SE,CI95_low,CI95_high,p,working_correlation,formula
+Full_CNM_minus_DNM,41926,16824,0.049598925827993905,0.014652418548596289,0.020880713186338527,0.07831713846964929,0.0007116960026645107,exchangeable,standardized_deltaBAG ~ case
+Healthy_only_CNM_minus_DNM,41926,16824,0.01304289475015777,0.015567386482433793,-0.017468622088828142,0.043554411589143686,0.4021236133865199,exchangeable,standardized_deltaBAG ~ case
